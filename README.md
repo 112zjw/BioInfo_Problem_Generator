@@ -2,6 +2,14 @@
 
 一个基于AI大模型的智能出题与练习平台，支持从PDF文档和生物图像中提取内容并自动生成相关题目。用户可以通过前端界面直接上传和插入图片来进行题目生成。
 
+## 项目资源
+
+项目源码托管在Gitee上，可通过以下命令克隆获取：
+
+```bash
+git clone https://gitee.com/zjw2050/bio-info_-problem_-generator.git
+```
+
 ## 项目简介
 
 BioInfo Problem Generator 是一个智能化的生物学科题目生成系统，能够：
