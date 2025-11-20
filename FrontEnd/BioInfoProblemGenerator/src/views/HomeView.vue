@@ -308,7 +308,7 @@ import {
   MagicStick,
 } from "@element-plus/icons-vue";
 
-axios.defaults.baseURL = "http://127.0.0.1:8000";
+axios.defaults.baseURL = "http://127.0.0.1:5173";
 
 const currentStep = ref(0);
 

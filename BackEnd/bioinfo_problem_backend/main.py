@@ -224,7 +224,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 TONGYI_API_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-DASHSCOPE_API_KEY = "sk-fe5efac948bf4f8aaef022efc6bbd0f5"
+DASHSCOPE_API_KEY = ""
 # 填入通义千问大模型API Key
 
 if not DASHSCOPE_API_KEY:
@@ -794,7 +794,7 @@ async def root():
 
 
 def main() -> None:
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=5173)
 
 
 if __name__ == "__main__":

@@ -172,6 +172,42 @@ npm run build
 ```
 构建后的文件位于`dist`目录，可部署到任何静态文件服务器。
 
+## 打包为独立exe文件
+
+本项目支持打包为独立的exe文件，方便在没有Python环境的机器上运行。
+
+### 打包步骤
+
+1. 确保已安装PyInstaller:
+```bash
+pip install pyinstaller
+```
+
+2. 构建前端项目:
+```bash
+cd FrontEnd/BioInfoProblemGenerator
+npm run build
+cd ../..
+```
+
+3. 将前端构建结果复制到后端:
+```bash
+python build_complete.py
+```
+
+4. 使用PyInstaller打包:
+```bash
+pyinstaller bioinfo_generator.spec
+```
+
+打包完成后，可执行文件位于`dist/bioinfo_generator.exe`，双击即可运行。
+
+### 打包脚本说明
+
+- `build_complete.py`: 自动化构建脚本，负责复制前端文件并调用PyInstaller
+- `bioinfo_generator.spec`: PyInstaller配置文件
+- `launcher.py`: 程序启动器，负责启动后端服务并打开浏览器
+
 ## 开发指南
 
 ### 添加新的题目模板
