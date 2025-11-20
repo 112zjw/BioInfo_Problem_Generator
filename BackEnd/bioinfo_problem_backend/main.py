@@ -224,7 +224,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 TONGYI_API_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-DASHSCOPE_API_KEY = ""
+DASHSCOPE_API_KEY = "sk-fe5efac948bf4f8aaef022efc6bbd0f5"
 # 填入通义千问大模型API Key
 
 if not DASHSCOPE_API_KEY:
